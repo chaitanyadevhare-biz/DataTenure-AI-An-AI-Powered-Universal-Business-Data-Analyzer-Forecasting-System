@@ -1,0 +1,10 @@
+to start env --  source venv/bin/activate
+to start bckend -- uvicorn main:app --reload
+to start fntend -- npm start
+
+
+to start postgre in terminal 
+sudo -i -u postgres
+psql -d aidb(dbname)
+\dt ---to view datasets
+DROP TABLE tablename
